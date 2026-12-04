@@ -4,7 +4,7 @@
     "url": "https://github.com/sponsors/ravidorr"
   },
   "name": "eslint-plugin-no-emoji",
-  "version": "2.0.25",
+  "version": "2.0.26",
   "description": "ESLint rule to disallow emoji characters in code",
   "type": "module",
   "exports": {
@@ -68,6 +68,12 @@
   "overrides": {
     "@istanbuljs/load-nyc-config": {
       "js-yaml": "5.4.3"
+    },
+    "jest-config": {
+      "glob": "^14.0.6"
+    },
+    "@jest/reporters": {
+      "glob": "^14.0.6"
     }
   },
   "lint-staged": {
