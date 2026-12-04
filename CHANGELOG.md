@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.26] - 2026-12-04
+
+### Security
+
+- Pinned the `glob` dev dependency used by Jest to 14.0.6 or later to address GHSA-qxr8-q827-836c.
+
 ## [2.0.25] - 2026-12-04
 
 ### Security
@@ -191,7 +197,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Keycap emojis
 - Pre-configured recommended configs for both legacy and flat config formats
 
-[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.25...HEAD
+[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.26...HEAD
+[2.0.26]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.25...v2.0.26
 [2.0.25]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.24...v2.0.25
 [2.0.24]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.23...v2.0.24
 [2.0.23]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.22...v2.0.23
