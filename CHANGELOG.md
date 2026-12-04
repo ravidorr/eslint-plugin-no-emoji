@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.25] - 2026-12-04
+
+### Security
+
+- Updated the `cross-spawn` dev dependency to 7.1.2 to address GHSA-ghv9-86vm-4v8m.
+
 ## [2.0.24] - 2026-12-02
 
 ### Changed
@@ -185,7 +191,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Keycap emojis
 - Pre-configured recommended configs for both legacy and flat config formats
 
-[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.24...HEAD
+[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.25...HEAD
+[2.0.25]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.24...v2.0.25
 [2.0.24]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.23...v2.0.24
 [2.0.23]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.22...v2.0.23
 [2.0.22]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.21...v2.0.22
