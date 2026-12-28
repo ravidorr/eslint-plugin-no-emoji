@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.29] - 2026-12-28
+
+### Changed
+
+- Updated dev dependencies (2 updates via Dependabot).
+
 ## [2.0.28] - 2026-12-21
 
 ### Changed
@@ -209,7 +215,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Keycap emojis
 - Pre-configured recommended configs for both legacy and flat config formats
 
-[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.28...HEAD
+[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.29...HEAD
+[2.0.29]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.28...v2.0.29
 [2.0.28]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.27...v2.0.28
 [2.0.27]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.26...v2.0.27
 [2.0.26]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.25...v2.0.26
