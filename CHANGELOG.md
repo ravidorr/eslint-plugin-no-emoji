@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.30] - 2026-12-31
+
+### Security
+
+- Updated the `minimatch` dev dependency to 11.0.31 to address GHSA-p9q2-3w37-w9wr.
+
 ## [2.0.29] - 2026-12-28
 
 ### Changed
@@ -215,7 +221,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Keycap emojis
 - Pre-configured recommended configs for both legacy and flat config formats
 
-[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.29...HEAD
+[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.30...HEAD
+[2.0.30]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.29...v2.0.30
 [2.0.29]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.28...v2.0.29
 [2.0.28]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.27...v2.0.28
 [2.0.27]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.26...v2.0.27
