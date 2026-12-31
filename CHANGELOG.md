@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.31] - 2026-12-31
+
+### Security
+
+- Updated the `glob` dev dependency override to 15.0.14 or later to address GHSA-w4g8-mp59-hhc3, GHSA-ph72-6qx5-m2gq, GHSA-c2rc-mfgr-7g6v and GHSA-hp5p-9wvv-f553.
+
 ## [2.0.30] - 2026-12-31
 
 ### Security
@@ -221,7 +227,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Keycap emojis
 - Pre-configured recommended configs for both legacy and flat config formats
 
-[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.30...HEAD
+[Unreleased]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.31...HEAD
+[2.0.31]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.30...v2.0.31
 [2.0.30]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.29...v2.0.30
 [2.0.29]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.28...v2.0.29
 [2.0.28]: https://github.com/ravidorr/eslint-plugin-no-emoji/compare/v2.0.27...v2.0.28
